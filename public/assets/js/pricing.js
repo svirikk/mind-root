@@ -6,7 +6,7 @@
   if (typeof module === 'object' && module.exports) module.exports = factory();
   else root.Pricing = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
-  var UNIT_PRICE = 80;          // GEL per bottle
+  var UNIT_PRICE = 90;          // GEL per bottle
   var DISCOUNT_PERCENT = 20;
   var MIN_BOTTLES_FOR_DISCOUNT = 2;
   var BOTTLES_PER_ITEM = { mane: 1, cord: 1, dual: 2 };
