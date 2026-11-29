@@ -2,9 +2,9 @@
 """All user-facing strings, per language. Edit freely without touching bot.py logic."""
 
 PRODUCTS = {
-    "mane": {"price": 80, "emoji": "🧠"},
-    "cord": {"price": 80, "emoji": "⚡"},
-    "bundle": {"price": 128, "emoji": "🍄"},
+    "mane": {"price": 90, "emoji": "🧠"},
+    "cord": {"price": 90, "emoji": "⚡"},
+    "bundle": {"price": 144, "emoji": "🍄"},
 }
 
 LANGS = ["en", "uk", "ru", "ka"]
@@ -50,7 +50,7 @@ T = {
             "*Caution:* Do not exceed recommended dose. Pregnant or nursing women, children under 18, "
             "and individuals with a medical condition or taking medication should consult a healthcare "
             "professional before use. Dietary supplement, not a medicine.\n\n"
-            "*Price: 80 ₾*"
+            "*Price: 90 ₾*"
         ),
         "cord": (
             "⚡ *Cordyceps Mushroom*\n\n"
@@ -63,12 +63,12 @@ T = {
             "*Caution:* Do not exceed recommended dose. Pregnant or nursing women, children under 18, "
             "and individuals with a medical condition or taking medication should consult a healthcare "
             "professional before use. Dietary supplement, not a medicine.\n\n"
-            "*Price: 80 ₾*"
+            "*Price: 90 ₾*"
         ),
         "bundle": (
             "🍄 *Dual Complex (Lion's Mane + Cordyceps)*\n\n"
             "Both bottles in one set — 20% off automatically.\n\n"
-            "*Price: 128 ₾ (instead of 160 ₾)*"
+            "*Price: 144 ₾ (instead of 180 ₾)*"
         ),
     },
     "ask_details": (
@@ -157,7 +157,7 @@ T = {
             "*Застосування:* 2 капсули, 1–2 рази на день, бажано під час їжі\n"
             "*120 капсул у баночці — до 2 місяців прийому*\n\n"
             "*Застереження:* Не перевищувати рекомендовану дозу. Це харчова добавка, не є ліками.\n\n"
-            "*Ціна: 80 ₾*"
+            "*Ціна: 90 ₾*"
         ),
         "cord": (
             "⚡ *Cordyceps Mushroom*\n\n"
@@ -168,12 +168,12 @@ T = {
             "*Застосування:* 2 капсули, 1–2 рази на день, бажано під час їжі\n"
             "*120 капсул у баночці — до 2 місяців прийому*\n\n"
             "*Застереження:* Не перевищувати рекомендовану дозу. Це харчова добавка, не є ліками.\n\n"
-            "*Ціна: 80 ₾*"
+            "*Ціна: 90 ₾*"
         ),
         "bundle": (
             "🍄 *Dual Complex (Lion's Mane + Cordyceps)*\n\n"
             "Обидва продукти в одному замовленні — вигода 20%.\n\n"
-            "*Ціна: 128 ₾ (замість 160 ₾)*"
+            "*Ціна: 144 ₾ (замість 180 ₾)*"
         ),
     },
     "ask_details": (
@@ -261,7 +261,7 @@ T = {
             "*Применение:* 2 капсулы, 1–2 раза в день, желательно во время еды\n"
             "*120 капсул в баночке — до 2 месяцев приёма*\n\n"
             "*Предостережение:* Не превышать рекомендуемую дозу. Пищевая добавка, не является лекарством.\n\n"
-            "*Цена: 80 ₾*"
+            "*Цена: 90 ₾*"
         ),
         "cord": (
             "⚡ *Cordyceps Mushroom*\n\n"
@@ -272,12 +272,12 @@ T = {
             "*Применение:* 2 капсулы, 1–2 раза в день, желательно во время еды\n"
             "*120 капсул в баночке — до 2 месяцев приёма*\n\n"
             "*Предостережение:* Не превышать рекомендуемую дозу. Пищевая добавка, не является лекарством.\n\n"
-            "*Цена: 80 ₾*"
+            "*Цена: 90 ₾*"
         ),
         "bundle": (
             "🍄 *Dual Complex (Lion's Mane + Cordyceps)*\n\n"
             "Оба продукта в одном наборе — скидка 20%.\n\n"
-            "*Цена: 128 ₾ (вместо 160 ₾)*"
+            "*Цена: 144 ₾ (вместо 180 ₾)*"
         ),
     },
     "ask_details": (
@@ -365,7 +365,7 @@ T = {
             "*რეკომენდებული მიღება:* 2 კაფსულა, დღეში 1–2-ჯერ, სასურველია საკვებთან ერთად\n"
             "*120 კაფსულა ქილაში — დაახლ. 2 თვის მარაგი*\n\n"
             "*გაფრთხილება:* არ გადააჭარბოთ რეკომენდებულ დოზას. კვებითი დანამატი, არ არის წამალი.\n\n"
-            "*ფასი: 80 ₾*"
+            "*ფასი: 90 ₾*"
         ),
         "cord": (
             "⚡ *Cordyceps Mushroom*\n\n"
@@ -376,12 +376,12 @@ T = {
             "*რეკომენდებული მიღება:* 2 კაფსულა, დღეში 1–2-ჯერ, სასურველია საკვებთან ერთად\n"
             "*120 კაფსულა ქილაში — დაახლ. 2 თვის მარაგი*\n\n"
             "*გაფრთხილება:* არ გადააჭარბოთ რეკომენდებულ დოზას. კვებითი დანამატი, არ არის წამალი.\n\n"
-            "*ფასი: 80 ₾*"
+            "*ფასი: 90 ₾*"
         ),
         "bundle": (
             "🍄 *Dual Complex (Lion's Mane + Cordyceps)*\n\n"
             "ორივე პროდუქტი ერთ შეკვეთაში — 20% ფასდაკლება.\n\n"
-            "*ფასი: 128 ₾ (160 ₾-ის ნაცვლად)*"
+            "*ფასი: 144 ₾ (180 ₾-ის ნაცვლად)*"
         ),
     },
     "ask_details": (
