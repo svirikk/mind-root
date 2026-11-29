@@ -2,7 +2,7 @@
 """Server-side pricing — the single source of truth. Mirrors public/assets/js/pricing.js.
 Integer GEL only. The browser's numbers are never trusted."""
 
-UNIT_PRICE = 80
+UNIT_PRICE = 90
 DISCOUNT_PERCENT = 20
 MIN_BOTTLES_FOR_DISCOUNT = 2
 BOTTLES_PER_ITEM = {"mane": 1, "cord": 1, "dual": 2}
