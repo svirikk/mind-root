@@ -301,10 +301,12 @@ async def on_learn_more(callback: CallbackQuery):
 @router.callback_query(F.data == "back_to_catalog")
 async def on_back(callback: CallbackQuery, state: FSMContext):
     await state.clear()
-    lang = storage.get_user_lang(callback.from_user.id) or "uk"
     await callback.answer()
-    await send_catalog(callback.message.chat.id, lang)
-
+    try:
+        await callback.message.delete()
+    except Exception:
+        lang = storage.get_user_lang(callback.from_user.id) or "uk"
+        await send_catalog(callback.message.chat.id, lang)
 
 @router.callback_query(F.data.startswith("order:"))
 async def on_order_start(callback: CallbackQuery, state: FSMContext):
