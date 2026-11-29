@@ -169,6 +169,25 @@ async def handle_order(request: web.Request) -> web.Response:
     })
 
 
+async def handle_llms(request):
+    return web.FileResponse(PUBLIC_DIR / "llms.txt", headers={"Content-Type": "text/plain; charset=utf-8"})
+
+
+async def handle_robots(request):
+    return web.FileResponse(PUBLIC_DIR / "robots.txt", headers={"Content-Type": "text/plain; charset=utf-8"})
+
+
+async def handle_sitemap(request):
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '  <url><loc>https://mindroot.ge/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>\n'
+        '  <url><loc>https://mindroot.ge/legal</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>\n'
+        '</urlset>\n'
+    )
+    return web.Response(text=xml, content_type="application/xml", charset="utf-8")
+    
+
 async def on_cleanup(app: web.Application):
     if app.get("admin_bot"):
         await app["admin_bot"].session.close()
@@ -179,6 +198,9 @@ def make_app() -> web.Application:
     app["admin_bot"] = Bot(token=ADMIN_WEB_BOT_TOKEN) if ADMIN_WEB_BOT_TOKEN else None
     app.router.add_get("/", handle_index)
     app.router.add_get("/legal", handle_legal)
+    app.router.add_get("/llms.txt", handle_llms)
+    app.router.add_get("/robots.txt", handle_robots)
+    app.router.add_get("/sitemap.xml", handle_sitemap)
     app.router.add_get("/healthz", handle_health)
     app.router.add_post("/api/order", handle_order)
     app.router.add_static("/assets", PUBLIC_DIR / "assets")
